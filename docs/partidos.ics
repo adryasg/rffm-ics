@@ -62,14 +62,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rffm-ec63bb0f3cfaeb04@agenda
-DTSTAMP:20261220T000000Z
-SUMMARY:Juvenil A (14:15): C.D. Humanes 'A' - A.D. Nuevo Versalles-loranca 
+DTSTAMP:20261219T000000Z
+SUMMARY:Juvenil A (19:45): C.D. Humanes 'A' - A.D. Nuevo Versalles-loranca 
  'A'
-DTSTART;TZID=Europe/Madrid:20261220T130000
-DTEND;TZID=Europe/Madrid:20261220T154500
+DTSTART;TZID=Europe/Madrid:20261219T183000
+DTEND;TZID=Europe/Madrid:20261219T211500
 LOCATION:HUMANES - EMILIO ZAZO 2
 DESCRIPTION:Jornada 14 (20-12-2026) · PRIMERA DIVISIÓN AUTONÓMICA JUVENI
- L Grupo 4 · Fuente: RFFM · Partido a las 14:15\, llegar a las 13:00 (75 
+ L Grupo 4 · Fuente: RFFM · Partido a las 19:45\, llegar a las 18:30 (75 
  min antes) · Duración 90 min
 STATUS:CONFIRMED
 END:VEVENT
